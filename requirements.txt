@@ -1,0 +1,13 @@
+# Core dependencies untuk Pedestrian Rider Detector
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.21.0
+pathlib2>=2.3.0
+tqdm>=4.64.0
+
+# Core Python imaging
+Pillow>=8.3.0
+
+# Optional dependencies untuk enhanced features
+torch>=1.12.0
+torchvision>=0.13.0

@@ -1,0 +1,14 @@
+2025-06-14 12:33:46,135 - __main__ - INFO - Model loaded successfully: models/yolov8n.pt
+2025-06-14 12:33:46,147 - __main__ - INFO - Processing video: input/videos/02_64_6404_00_0605096c000000250104250611094355.mp4
+2025-06-14 12:33:46,147 - __main__ - INFO - Video info: 704x576, 25 FPS, 260 frames
+2025-06-14 12:33:46,150 - __main__ - INFO - Output video: output/videos/tracked_result.mp4
+2025-06-14 12:33:48,838 - __main__ - ERROR - Error processing video input/videos/02_64_6404_00_0605096c000000250104250611094355.mp4: 'final_classification'
+2025-06-14 12:35:24,148 - __main__ - INFO - Model loaded successfully: models/yolov8n.pt
+2025-06-14 12:35:24,161 - __main__ - INFO - Processing video: input/videos/02_64_6404_00_0605096c000000250104250611094355.mp4
+2025-06-14 12:35:24,162 - __main__ - INFO - Video info: 704x576, 25 FPS, 260 frames
+2025-06-14 12:35:24,165 - __main__ - INFO - Output video: output/videos/tracked_result.mp4
+2025-06-14 12:36:10,520 - __main__ - INFO - Video processing complete!
+2025-06-14 12:36:10,521 - __main__ - INFO - Stable pedestrians: 16
+2025-06-14 12:36:10,521 - __main__ - INFO - Stable riders: 5
+2025-06-14 12:36:10,521 - __main__ - INFO - Flickering objects: 3
+2025-06-14 12:36:10,709 - __main__ - INFO - Analysis saved to: output/videos/stability_analysis.json
